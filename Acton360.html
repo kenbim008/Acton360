@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Acton360.com - Preview</title>
+    <style>
+        /* Basic Reset & Typography */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        body {
+            background-color: #ffffff;
+            color: #333333;
+        }
+
+        /* Navigation Bar */
+        .navbar {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 15px 40px;
+            border-bottom: 1px solid #e0e0e0;
+        }
+
+        .logo-placeholder {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            font-weight: bold;
+            font-size: 1.4rem;
+            color: #1e5656;
+        }
+
+        .logo-circle {
+            width: 30px;
+            height: 30px;
+            background: linear-gradient(45deg, #1e5656, #cca043);
+            border-radius: 50%;
+        }
+
+        .btn-signin {
+            padding: 8px 20px;
+            border: 1px solid #1e5656;
+            background: transparent;
+            color: #1e5656;
+            font-weight: 600;
+            cursor: pointer;
+            border-radius: 4px;
+            transition: all 0.3s ease;
+        }
+
+        .btn-signin:hover {
+            background-color: #1e5656;
+            color: #ffffff;
+        }
+
+        /* Hero Section */
+        .hero-section {
+            background-color: #1e5656;
+            color: #ffffff;
+            text-align: center;
+            padding: 60px 20px 80px 20px;
+            position: relative;
+            overflow: hidden;
+        }
+
+        /* Decorative Background Splat to mimic the golden corner */
+        .hero-section::after {
+            content: "";
+            position: absolute;
+            right: -100px;
+            bottom: -100px;
+            width: 300px;
+            height: 300px;
+            background-color: #cca043;
+            transform: rotate(45deg);
+            z-index: 1;
+            opacity: 0.8;
+        }
+
+        .hero-content {
+            position: relative;
+            z-index: 2;
+            max-width: 800px;
+            margin: 0 auto;
+        }
+
+        .hero-content h1 {
+            font-size: 2.8rem;
+            font-weight: 700;
+            margin-bottom: 20px;
+        }
+
+        .hero-content .tagline {
+            font-size: 1.25rem;
+            font-style: italic;
+            margin-bottom: 15px;
+            color: #e0f2f1;
+        }
+
+        .hero-content .description {
+            font-size: 1.1rem;
+            line-height: 1.6;
+            margin-bottom: 35px;
+            opacity: 0.9;
+        }
+
+        .btn-signup {
+            padding: 12px 40px;
+            background: transparent;
+            border: 2px solid #ffffff;
+            color: #ffffff;
+            font-size: 1rem;
+            font-weight: bold;
+            cursor: pointer;
+            border-radius: 4px;
+            margin-bottom: 50px;
+            transition: all 0.3s ease;
+        }
+
+        .btn-signup:hover {
+            background-color: #ffffff;
+            color: #1e5656;
+        }
+
+        /* Responsive Video Wrapper */
+        .video-container {
+            max-width: 720px;
+            margin: 0 auto;
+            position: relative;
+            padding-bottom: 40.25%; /* 16:9 Aspect Ratio */
+            height: 0;
+            overflow: hidden;
+            border-radius: 8px;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.3);
+            z-index: 2;
+        }
+
+        .video-container iframe {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            border: none;
+        }
+
+        /* Features Section */
+        .features-section {
+            padding: 60px 40px;
+            text-align: center;
+            background-color: #fcfcfc;
+        }
+
+        .features-section h2 {
+            font-size: 2rem;
+            color: #1e5656;
+            margin-bottom: 30px;
+        }
+
+        .features-list {
+            list-style: none;
+            max-width: 650px;
+            margin: 0 auto;
+            text-align: left;
+        }
+
+        .features-list li {
+            font-size: 1.15rem;
+            margin-bottom: 20px;
+            color: #444444;
+            position: relative;
+            padding-left: 35px;
+            line-height: 1.4;
+        }
+
+        /* Custom Checkmark Icons */
+        .features-list li::before {
+            content: "✓";
+            position: absolute;
+            left: 5px;
+            top: -2px;
+            color: #cca043;
+            font-size: 1.3rem;
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+
+    <header class="navbar">
+        <div class="logo-placeholder">
+            <div class="logo-circle"></div>
+            <span>Acton360</span>
+        </div>
+        <button class="btn-signin">Sign in</button>
+    </header>
+
+    <section class="hero-section">
+        <div class="hero-content">
+            <h1>Welcome to acton360.com</h1>
+            <p class="tagline">Where we connect Handyman to opportunities.</p>
+            <p class="description">
+                Acton360 is a collaboration hub for anyone seeking services (i.e. Job Providers) 
+                and those who provide these services (Service Providers).
+            </p>
+            <button class="btn-signup">Sign Up</button>
+        </div>
+
+        <div class="video-container">
+            <iframe 
+                src="https://www.youtube.com/embed/gLpA_I_H_Yw" 
+                title="Welcome to acton360.com - YouTube" 
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" 
+                allowfullscreen>
+            </iframe>
+        </div>
+    </section>
+
+    <section class="features-section">
+        <h2>Why Choose Us?</h2>
+        <ul class="features-list">
+            <li>Easy access to vetted vendors and service providers.</li>
+            <li>Less time spent searching for credible service providers.</li>
+            <li>Post Jobs and select vendors based on value proposition.</li>
+        </ul>
+    </section>
+
+</body>
+</html>
