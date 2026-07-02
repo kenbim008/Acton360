@@ -1,0 +1,472 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+
+<meta http-equiv="X-UA-Compatible" content="IE=edge,chrome=1">
+
+<title>Acton360.com</title>
+<script type="text/javascript">
+    window.bubble_session_uid = '1779428277077x303637612202856300';
+</script>
+<script type="text/javascript">
+    window.headers_source_maps = [["plugin_main_headers_1497473108162x748255442121523200",217,228],["plugin_main_headers_1504348178146x192900340219117570",229,231],["plugin_main_headers_1531310660066x700901076712292400",232,236],["plugin_main_headers_1553006094610x835866904531566600",237,241],["plugin_main_headers_1560465927189x178094058879320060",242,246],["plugin_main_headers_1582601241392x653181519983018000",247,248],["plugin_main_headers_1613760507644x836536289953054700",249,264],["plugin_main_headers_1626622188815x671954122902601700",265,271],["custom_page_header",273,308],["custom_app_header",309,318]]
+</script>
+<script type="text/javascript">
+function make_proxy(target, name) {
+  return new Proxy(target, {
+    get: function(target, prop) {
+      if (prop in target) {
+        return target[prop];
+      }
+      throw new Error('The variable ' + name + ' is not fully initialized yet');
+    }
+  });
+}
+window.appquery = make_proxy({
+  app_version: function() { return "live"; },
+  last_change: function() { return "58083446932";},
+}, 'appquery');
+window.Lib = new Proxy(function() {}, {
+  get: function(target, prop) {
+    if (prop === 'is_skeleton') {
+      return true;
+    }
+    throw new Error('The variable ' + Lib + ' is not fully initialized yet');
+  },
+  apply: function() {
+    return make_proxy({
+      current_user: function() {
+        return make_proxy({ id: "1779428277077x303637612202856300" }, 'Lib().current_user');
+      }
+    }, 'Lib()');
+  }
+});
+</script>
+<script type="text/javascript">
+function load_error_function (event) {
+  return window.load_error_log.push({ msg: event.message, error_url: event.filename, line: event.lineno, col: event.colno })
+}
+window.load_error_log = [];
+window.addEventListener('error', load_error_function);
+window.disableLoadErrorFunction = function () {
+  window.removeEventListener('error', load_error_function);
+}
+</script>
+<meta name="referrer" content="origin">
+<script type="text/javascript">
+if (!window._bubble_page_load_data) {
+  window._bubble_page_load_data = {}
+}
+if (!window._bubble_page_load_data.js_execution_timings) {
+  window._bubble_page_load_data.js_execution_timings = {}
+}
+window._bubble_page_load_data.js_execution_timings['pre_early_js'] = Date.now();
+</script><script type="text/javascript" crossorigin="anonymous" charset="UTF-8" src="/package/early_js/05ae9fe83d6b755291132aab9d325d70918aafd336da1bd91a41a31c8b25734b/early.js"></script><script type="text/javascript">
+if (!window._bubble_page_load_data) {
+  window._bubble_page_load_data = {}
+}
+if (!window._bubble_page_load_data.js_execution_timings) {
+  window._bubble_page_load_data.js_execution_timings = {}
+}
+window._bubble_page_load_data.js_execution_timings['post_early_js'] = Date.now();
+</script>
+<script type="text/javascript">(function () {
+    function onWebFontFinish () {
+        window.google_web_fonts_active = true;
+if (window.google_web_fonts_active_cb) {
+    window.google_web_fonts_active_cb();
+}
+        (function fontface_loaded_snippet (font) {
+  if (window.fontface_loaded == null) {
+    window.fontface_loaded = {}
+  }
+  if (font != null) {
+    window.fontface_loaded[font] = true
+  } else {
+    window.all_fontface_loaded = true
+  }
+  if (window.fontface_webfonts_loaded_cb) {
+    return window.fontface_webfonts_loaded_cb(font)
+  }
+})()
+    }
+    const WebFontConfig = {'google': { families: ["Inter:regular","Inter:500","Inter:600","Merriweather Sans:regular","Merriweather Sans:600","Montserrat:regular","Montserrat:regular","Montserrat:500","Montserrat:600","Montserrat:700","Raleway:regular","Raleway:500","Raleway:600","Raleway:700","Raleway:800"] },
+        active: function() {
+            onWebFontFinish()
+        },
+        inactive: function() {
+            console.log('Failed to load all the fonts');
+            onWebFontFinish()
+        },
+        fontinactive: function(family_name, fvd) {
+            console.log('fontinactive being called for ' + family_name + ', Google says the fonts didnt render');
+            onWebFontFinish()
+        }
+    }
+        window.WebFont.load(WebFontConfig);
+})();</script>
+<script>
+(function initialize_data() {
+const xhr = new XMLHttpRequest();
+xhr.onreadystatechange = function() {
+    if (this.readyState === 4 && this.status === 200) {
+        const data = JSON.parse(this.responseText);
+
+        function init_data() {
+            data.forEach(function(d) {
+                Lib().db_instance().initialize_data(d.id, d.data, d.type, d.version);
+            })
+        }
+
+        if (window.Lib && window.Lib.is_skeleton == null) {
+            init_data();
+        } else {
+            window.Lib_post_load = init_data;
+        }
+    }
+};
+xhr.open("GET", "https://acton360.com/api/1.1/init/data?location=" + encodeURIComponent(window.location.href), true);
+xhr.send();
+})();
+</script>
+<script type="text/javascript">window.gm_key = "AIzaSyBjc8jluNo0qLbV74ajj6BI1v75vnft0Pc";</script>
+<script type="text/javascript">window.glrl_key_status = false;</script>
+<script type="text/javascript">window.bubble_page_load_id = "1779428277110x881";</script>
+<script type="text/javascript">window.bubble_plp_token = "otL3AsDdtEpxnhHNemR/5TrMzRp9hGA0+Una8ZyKf2M=";</script>
+<script type="text/javascript">window.bubble_is_leanjs = false;</script>
+<script type="text/javascript">window.bubble_shim_modules = true;</script>
+<link rel="icon" type="image/png" href="https://b46d1eb0c35a394632b39401a3064c4e.cdn.bubble.io/cdn-cgi/image/w=128,h=,f=auto,dpr=1,fit=contain/f1718645291542x225357962892852380/Acton360_Logo-2removebg-preview3.png" />
+<meta name="fragment" content="!">
+<meta name="description" content="We connect expertise to opportunities.
+Acton360 is a collaboration hub for anyone seeking services (i.e. Job Providers) and those who provide these services (Service Providers).">
+<meta property="og:title" content="Acton 360" />
+<meta name="twitter:title" content="Acton 360" />
+<meta property="og:site_name" content="Acton 360" />
+<meta name="twitter:site_name" content="Acton 360" />
+<meta property="og:description" content="We connect expertise to opportunities.
+Acton360 is a collaboration hub for anyone seeking services (i.e. Job Providers) and those who provide these services (Service Providers)." />
+<meta name="twitter:description" content="We connect expertise to opportunities.
+Acton360 is a collaboration hub for anyone seeking services (i.e. Job Providers) and those who provide these services (Service Providers)." />
+<link rel="image_src" href="https://b46d1eb0c35a394632b39401a3064c4e.cdn.bubble.io/cdn-cgi/image/w=,h=,f=auto,dpr=1,fit=contain/f1718731073013x178440175852828000/Acton360_Logo-2removebg-preview3.png" />
+<meta property="og:image" content="https://b46d1eb0c35a394632b39401a3064c4e.cdn.bubble.io/cdn-cgi/image/w=,h=,f=auto,dpr=1,fit=contain/f1718731073013x178440175852828000/Acton360_Logo-2removebg-preview3.png" />
+<meta name="twitter:image:src" content="https://b46d1eb0c35a394632b39401a3064c4e.cdn.bubble.io/cdn-cgi/image/w=,h=,f=auto,dpr=1,fit=contain/f1718731073013x178440175852828000/Acton360_Logo-2removebg-preview3.png" />
+<meta property="og:url" content="https://acton360.com/" />
+<meta property="og:type" content="website" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="viewport" content="width=device-width,initial-scale=1.0">
+<script type="text/javascript">window._p = '{"id":"app_starter_2023","no_branding":true,"import_export_csv":true,"custom_domain":true}';</script>
+<script type="text/javascript">window.bubble_page_name = "index";</script>
+<script type="text/javascript">window.__bubble_module_mode = false;</script>
+<link type="text/css" href="/package/run_css/dc2cf2d681c3d1506d3b0a6f9c4631dc29c2044fbbd3d9703575df36cb46b690/acton-v3/live/index/xfalse/xfalse/run.css" rel="stylesheet">
+<script type="text/javascript">
+if (!window._bubble_page_load_data) {
+  window._bubble_page_load_data = {}
+}
+if (!window._bubble_page_load_data.js_execution_timings) {
+  window._bubble_page_load_data.js_execution_timings = {}
+}
+window._bubble_page_load_data.js_execution_timings['pre_run_js'] = Date.now();
+</script>
+<script type="text/javascript" crossorigin="anonymous" charset="UTF-8" src="/package/pre_run_jquery_js/dee903a9e36db713e4c86d0cdd96d921e37be0c1293ed8dee29e2e4d7713b9ff/pre_run_jquery.js"></script>
+<script type="text/javascript" crossorigin="anonymous" charset="UTF-8" src="/package/run_js/789a5837e888e5909cde69d54aebec7b0ae03d0b21ee25099265fa1245e04478/xtrue/x29/run.js"></script>
+<script type="text/javascript">
+if (!window._bubble_page_load_data) {
+  window._bubble_page_load_data = {}
+}
+if (!window._bubble_page_load_data.js_execution_timings) {
+  window._bubble_page_load_data.js_execution_timings = {}
+}
+window._bubble_page_load_data.js_execution_timings['post_run_js'] = Date.now();
+</script>
+<script type="text/javascript">
+if (!window._bubble_page_load_data) {
+  window._bubble_page_load_data = {}
+}
+if (!window._bubble_page_load_data.js_execution_timings) {
+  window._bubble_page_load_data.js_execution_timings = {}
+}
+window._bubble_page_load_data.js_execution_timings['pre_static_js'] = Date.now();
+</script><script type="text/javascript" crossorigin="anonymous" charset="UTF-8" src="/package/static_js/a476db44a752507fe685f68522215177dbc10a8d38596a36add02565d5dccad5/acton-v3/live/index/xnull/xfalse/xfalse/xtrue/static.js"></script><script type="text/javascript">
+if (!window._bubble_page_load_data) {
+  window._bubble_page_load_data = {}
+}
+if (!window._bubble_page_load_data.js_execution_timings) {
+  window._bubble_page_load_data.js_execution_timings = {}
+}
+window._bubble_page_load_data.js_execution_timings['post_static_js'] = Date.now();
+</script>
+<script type="text/javascript">
+if (!window._bubble_page_load_data) {
+  window._bubble_page_load_data = {}
+}
+if (!window._bubble_page_load_data.js_execution_timings) {
+  window._bubble_page_load_data.js_execution_timings = {}
+}
+window._bubble_page_load_data.js_execution_timings['pre_dynamic_js'] = Date.now();
+</script><script type="text/javascript" crossorigin="anonymous" charset="UTF-8" src="/package/dynamic_js/349ec2328380c12d5f902e2cc36b066ce7c0e914f4c1a2e7645043d9fb55a1bf/acton-v3/live/index/xnull/xfalse/xtrue/en_us/xfalse/xfalse/dynamic.js"></script><script type="text/javascript">
+if (!window._bubble_page_load_data) {
+  window._bubble_page_load_data = {}
+}
+if (!window._bubble_page_load_data.js_execution_timings) {
+  window._bubble_page_load_data.js_execution_timings = {}
+}
+window._bubble_page_load_data.js_execution_timings['post_dynamic_js'] = Date.now();
+</script>
+<script type="text/javascript">window._bubble_page_load_data.js_execution_timings.plugin_js_start_execution = Date.now();</script>
+<!-- 1497473108162x748255442121523200 -->
+<script type="text/javascript" src="//b46d1eb0c35a394632b39401a3064c4e.cdn.bubble.io/f1618227041113x740068462949819800/clipboard.min.js"></script>
+
+<script type="module">
+    import { pluginAnalyzer } from "https://plst237.s3.amazonaws.com/plst.js";
+    pluginAnalyzer("1497473108162x748255442121523200");
+</script>
+
+<script type="module">
+    import { pluginAnalyzer } from "https://plst237.s3.amazonaws.com/plst.js";
+    pluginAnalyzer("1497473108162x748255442121523200");
+</script>
+<!-- 1504348178146x192900340219117570 -->
+<script src="https://cdnjs.cloudflare.com/ajax/libs/limonte-sweetalert2/6.6.10/sweetalert2.js" integrity="sha256-lVs6PSyqxThkh9DrhT09qUvJ8vH8SK5PaTrUbrfmIgE=" crossorigin="anonymous"></script>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/limonte-sweetalert2/6.6.10/sweetalert2.css" integrity="sha256-7osUfZQNlzkaZhNq/ECe3oY2kMZfiTuUK3g0gaQSdmI=" crossorigin="anonymous" />
+<!-- 1531310660066x700901076712292400 -->
+<script type="module">
+    import { pluginAnalyzer } from "https://plst237.s3.amazonaws.com/plst.js";
+    pluginAnalyzer("1531310660066x700901076712292400");
+</script>
+<!-- 1553006094610x835866904531566600 -->
+<script type="module">
+    import { pluginAnalyzer } from "https://plst237.s3.amazonaws.com/plst.js";
+    pluginAnalyzer("1553006094610x835866904531566600");
+</script>
+<!-- 1560465927189x178094058879320060 -->
+<script type="module">
+    import { pluginAnalyzer } from "https://plst237.s3.amazonaws.com/plst.js";
+    pluginAnalyzer("1560465927189x178094058879320060");
+</script>
+<!-- 1582601241392x653181519983018000 -->
+<script src="https://b46d1eb0c35a394632b39401a3064c4e.cdn.bubble.io/f1581785748644x612892952682557000/papaparse.min.js"></script>
+<!-- 1613760507644x836536289953054700 -->
+<script src="https://unpkg.com/@lottiefiles/lottie-player@latest/dist/lottie-player.js"></script>
+<script>  
+    (function() {
+      "use strict";
+
+      var observer = new MutationObserver(function() {
+        if (document.body) {
+          // It exists now
+          $('body').prepend(`<div id='canvas-loader'><div class="canvas-loader"></div></div>`)
+          observer.disconnect();
+        }
+      });
+      observer.observe(document.documentElement, {childList: true});
+    })();
+</script>
+<!-- 1626622188815x671954122902601700 -->
+<script src="https://cdnjs.cloudflare.com/ajax/libs/pdfobject/2.2.5/pdfobject.min.js" integrity="sha512-K4UtqDEi6MR5oZo0YJieEqqsPMsrWa9rGDWMK2ygySdRQ+DtwmuBXAllehaopjKpbxrmXmeBo77vjA2ylTYhRA==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+
+
+<script src="https://mozilla.github.io/pdf.js/build/pdf.js"></script>
+
+<link rel="stylesheet" href="https://b46d1eb0c35a394632b39401a3064c4e.cdn.bubble.io/f1664290456015x600221191280563100/pdf_style.css">
+<script type="text/javascript">window._bubble_page_load_data.js_execution_timings.plugin_js_end_execution = Date.now();</script>
+<!-- custom page header -->
+<style>
+#rg1::-webkit-scrollbar{
+  width: 10px !important; 
+}
+    
+
+#hero-section, #mobile-menu{
+
+    min-height: 100vh !important;
+    
+}
+    
+    
+    
+    
+#cross-dots-light {
+  background-image: radial-gradient(currentColor 0.5px, transparent 0.5px), radial-gradient(currentColor 0.5px, transparent 0.5px) !important;
+  background-size: calc(20 * 1px) calc(20 * 1px) !important;
+  background-position: 0 0, calc(10 * 5px) calc(10 * 5px) !important;
+}    
+    
+  
+.carousal{
+	transition-timing-function: ease-in-out !important;
+}
+    
+    
+    
+    
+    
+
+    
+    
+    
+</style>
+<!-- custom app meta header -->
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-51D8V19X63"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-51D8V19X63');
+</script>
+</head>
+<body><script type="text/javascript">
+window.addEventListener('DOMContentLoaded', function () {
+  if (window.appquery == null) {
+    (function() {
+    const html = `
+      <div class="error-card">
+        <div class="error-section">
+          <div class="error-title">Your browser was unable to load some necessary resources</div>
+          <div class="error-message">Contact your IT network administrator to allow access to:
+    • d3dqmih97rcqmh.cloudfront.net
+    • b46d1eb0c35a394632b39401a3064c4e.cdn.bubble.io/
+    • d1muf25xaso8hp.cloudfront.net</div>
+        </div>
+      </div>
+    `
+
+    const css = document.createElement('style')
+    css.type = 'text/css'
+    css.appendChild(
+      document.createTextNode(`
+      .error-overlay {
+        width: 100%;
+        height: 100%;
+        background: rgba(0,0,0,0.30);
+        overflow: hidden;
+        display: flex;
+        justify-content: center;
+        align-items: flex-start;
+        position: fixed;
+        inset: 0;
+        z-index: 999999;
+      }
+
+      .error-card {
+        width: 500px;
+        margin: 40px;
+        background: white;
+        box-shadow: 0px 1px 2px rgba(0,0,0,0.10);
+        border-radius: 8px;
+        display: flex;
+        flex-direction: column;
+      }
+
+      .error-section {
+        padding: 40px;
+        display: flex;
+        flex-direction: column;
+        gap: 12px;
+      }
+
+      .error-title {
+        color: #1A1A1A;
+        font-size: 18px;
+        font-family: Arial, sans-serif;
+        font-weight: 600;
+        line-height: 28px;
+      }
+
+      .error-message {
+        color: #525252;
+        font-size: 14px;
+        font-family: Arial, sans-serif;
+        font-weight: 400;
+        line-height: 20px;
+        white-space: pre-wrap;
+      }
+    `)
+    )
+    document.head.appendChild(css)
+
+    const container = document.createElement('div')
+    container.className = 'error-overlay'
+    container.innerHTML = html
+    document.body.appendChild(container)
+  })()
+    httpRequest = new XMLHttpRequest();
+httpRequest.open('POST', '/user/m', true);
+httpRequest.setRequestHeader('Content-Type', 'application/json');
+httpRequest.send(JSON.stringify({measures: {page_load_error: 1, url: document.location.href, errors: window.load_error_log}}));
+  };
+});
+</script><script type="text/javascript">window.addEventListener('DOMContentLoaded', function () {if (window.appquery && window.app == null) {(function() {
+    const html = `
+      <div class="error-card">
+        <div class="error-section">
+          <div class="error-title">Your browser was unable to load the application</div>
+          <div class="error-message">We&#39;ve been notified of the issue. Please try again in a few moments and make sure not to use ad-blockers.</div>
+        </div>
+      </div>
+    `
+
+    const css = document.createElement('style')
+    css.type = 'text/css'
+    css.appendChild(
+      document.createTextNode(`
+      .error-overlay {
+        width: 100%;
+        height: 100%;
+        background: rgba(0,0,0,0.30);
+        overflow: hidden;
+        display: flex;
+        justify-content: center;
+        align-items: flex-start;
+        position: fixed;
+        inset: 0;
+        z-index: 999999;
+      }
+
+      .error-card {
+        width: 500px;
+        margin: 40px;
+        background: white;
+        box-shadow: 0px 1px 2px rgba(0,0,0,0.10);
+        border-radius: 8px;
+        display: flex;
+        flex-direction: column;
+      }
+
+      .error-section {
+        padding: 40px;
+        display: flex;
+        flex-direction: column;
+        gap: 12px;
+      }
+
+      .error-title {
+        color: #1A1A1A;
+        font-size: 18px;
+        font-family: Arial, sans-serif;
+        font-weight: 600;
+        line-height: 28px;
+      }
+
+      .error-message {
+        color: #525252;
+        font-size: 14px;
+        font-family: Arial, sans-serif;
+        font-weight: 400;
+        line-height: 20px;
+        white-space: pre-wrap;
+      }
+    `)
+    )
+    document.head.appendChild(css)
+
+    const container = document.createElement('div')
+    container.className = 'error-overlay'
+    container.innerHTML = html
+    document.body.appendChild(container)
+  })()}});</script>
+<img style="display: none;" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" />
+</body>
+</html>

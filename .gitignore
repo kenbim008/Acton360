@@ -1,0 +1,6 @@
+.vercel
+platform/node_modules
+platform/.next
+platform/data
+platform/.env
+.env*.local
